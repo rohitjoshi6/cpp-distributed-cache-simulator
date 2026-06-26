@@ -1,0 +1,11 @@
+build/
+.cache_cluster.pids
+node-*.log
+*.o
+*.a
+*.dylib
+*.so
+*.exe
+.DS_Store
+.idea/
+.vscode/
